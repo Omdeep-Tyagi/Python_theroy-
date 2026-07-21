@@ -1,0 +1,35 @@
+Python me string formatting ka matlab hota hai:
+
+String ke andar values ko properly insert karna
+
+Main tumhe saare important methods simple se advanced tak, examples ke saath samjhaata hoon 👇
+
+1️⃣ Old Style (% operator) ❌ (exam me mil sakta hai)
+name = "Om"
+age = 20
+
+print("My name is %s and age is %d" % (name, age))
+
+
+📌 %s → string
+📌 %d → integer
+
+2️⃣ str.format() ✅
+name = "Om"
+age = 20
+
+print("My name is {} and age is {}".format(name, age))
+
+Index based
+print("Age: {1}, Name: {0}".format(name, age))
+
+3️⃣ f-strings (BEST & MODERN WAY) ⭐⭐⭐
+name = "Om"
+age = 20
+
+print(f"My name is {name} and age is {age}")
+
+
+✔ Clean
+✔ Fast
+✔ Most used in industry

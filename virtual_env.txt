@@ -1,0 +1,29 @@
+# venv 
+
+python -m venv env 
+.\env\Scripts\activate
+deactivate
+
+
+
+# They create a virtual environment (venv) first so that bcrypt installs ONLY for that project, not globally on the system.
+
+# 🔹 What problem does venv solve?
+
+# Without venv:
+
+# All Python packages install globally
+
+# Different projects need different versions
+
+# One install can break another project
+
+# Debugging becomes a nightmare 😵
+
+# venv = isolated Python environment per project
+
+
+
+#to install
+pip install bcrypt
+pip show bcrypt

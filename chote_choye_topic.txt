@@ -1,0 +1,7 @@
+✅ Definition of Decorator in Python
+
+A decorator in Python is a function that modifies or extends the behavior of another function or method without changing its source code.
+
+🧠 One-line (exam / interview ready)
+
+Decorator allows adding extra functionality to a function in a clean and reusable way using the @ syntax.
